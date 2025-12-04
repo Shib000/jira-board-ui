@@ -1,0 +1,54 @@
+.app-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.app-header > form{
+    width: 40%;
+}
+.input-section{
+    font-size: 20px;
+    padding: 12px 15px;
+    border: 1px solid #dfe3e6;
+    width: 100%;
+    border-radius: 6px;
+    color: #000;
+    margin-bottom: 18px;
+    background-color: #f9f9f9;
+    font-weight: 500;
+}
+
+.task_form_button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.status-tag{
+    font-size: 15px;
+    padding-right: 16px;
+    padding-left: 5px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background-color: #f9f9f9;
+    color: #000;
+    border: 1px solid #dfe3e6;
+    border-radius: 6px;
+}
+
+.btn{
+    font-size: 18px;
+    background-color: blue;
+    color: white;
+    margin-left: 10px;
+    border-radius: 5px;
+    padding: 7px 10px;
+    border: 1px solid #dfe3e6;
+    cursor: pointer;
+}
+
+

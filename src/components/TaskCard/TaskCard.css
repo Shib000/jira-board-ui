@@ -1,0 +1,36 @@
+.task-card {
+  width: 100%;
+  border: 1px solid #dcdcdc;
+
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.task_card_bottom_line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.text {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.taskcard_btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.taskcard_btn:hover {
+  background-color: #dcdcdc;
+}
+.icon-class {
+  width: 20px;
+}

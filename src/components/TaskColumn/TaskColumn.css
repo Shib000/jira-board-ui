@@ -1,0 +1,13 @@
+.task_column_heading {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.section-list {
+  padding: 10px;
+  margin: 10px;
+}
+.task-column-icon {
+  width: 16px;
+  margin-right: 5px;
+}
